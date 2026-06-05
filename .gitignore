@@ -1,0 +1,5 @@
+# never commit anything that could hold a key
+*.bak
+*.bak.*
+anthropic-api-key
+.env
